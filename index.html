@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOTO ATELIER — L'univers de la moto, sans limites</title>
+  <meta name="description" content="Explorez les marques, découvrez les modèles et plongez dans l'univers du deux-roues.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">MOTO <span>·</span> ATELIER</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="#motos">Les motos</a>
+        <a href="#marques">Les marques</a>
+        <a href="#categories">Catégories</a>
+        <a href="#comparateur">Comparateur</a>
+        <a href="#favoris">Favoris <span class="fav-count" id="favCount">0</span></a>
+        <a href="#a-propos">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <img class="hero-img"
+           src="https://screenshot-to-scene-6645.lovable.app/assets/hero-DQcfJh0m.jpg"
+           alt="Café racer sur une route de montagne à l'aube">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Encyclopédie · Magazine · Atelier</p>
+        <h1>L'univers de la moto, sans limites.</h1>
+        <p class="hero-text">Explorez les marques, découvrez les modèles et plongez dans l'univers du deux-roues.</p>
+        <div class="hero-actions">
+          <a href="#motos" class="btn btn-primary">Explorer les motos</a>
+          <a href="#marques" class="btn btn-outline">Découvrir les marques</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark">Catégories</p>
+            <h2>Chaque style a son histoire.</h2>
+          </div>
+          <a href="#categories" class="link-arrow">Toutes les catégories →</a>
+        </div>
+
+        <div class="cat-grid reveal">
+          <a href="#" class="cat-card cat-big">
+            <h3>Sportives</h3>
+            <p>Carénées, précises et nées pour la vitesse : des machines taillées pour la route sinueuse comme pour le circuit.</p>
+          </a>
+          <a href="#" class="cat-card"><h3>Roadsters</h3></a>
+          <a href="#" class="cat-card"><h3>Naked bikes</h3></a>
+          <a href="#" class="cat-card"><h3>Superbike</h3></a>
+          <a href="#" class="cat-card"><h3>Sport touring</h3></a>
+        </div>
+
+        <div class="chips reveal">
+          <a href="#">Touring</a>
+          <a href="#">Adventure / Trail</a>
+          <a href="#">Enduro</a>
+          <a href="#">Motocross</a>
+          <a href="#">Scrambler</a>
+          <a href="#">Café Racer</a>
+          <a href="#">Bobber</a>
+          <a href="#">Cruiser</a>
+          <a href="#">Custom</a>
+          <a href="#">Road bikes</a>
+          <a href="#">Scooters</a>
+          <a href="#">Maxi-scooters</a>
+          <a href="#">Motos électriques</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTION -->
+    <section class="section section-alt" id="motos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark">Sélection de la rédaction</p>
+            <h2>Quatre motos, quatre caractères.</h2>
+          </div>
+        </div>
+
+        <div class="moto-grid">
+          <article class="moto-card reveal" data-id="ducati-panigale-v4-2018">
+            <button class="fav-btn" aria-label="Ajouter aux favoris">♥</button>
+            <a href="#">
+              <div class="moto-visual">Panigale V4</div>
+              <div class="moto-body">
+                <p class="moto-meta">Ducati · 2018 · Superbike</p>
+                <h3>Panigale V4</h3>
+                <p>Le premier V4 de série de Ducati, dérivé du Desmosedici de MotoGP.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="moto-card reveal" data-id="triumph-thruxton-rs-2020">
+            <button class="fav-btn" aria-label="Ajouter aux favoris">♥</button>
+            <a href="#">
+              <div class="moto-visual">Thruxton RS</div>
+              <div class="moto-body">
+                <p class="moto-meta">Triumph · 2020 · Café Racer</p>
+                <h3>Thruxton RS</h3>
+                <p>Le café racer britannique ultime, équipé Öhlins et Brembo.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="moto-card reveal" data-id="bmw-r-1250-gs-2019">
+            <button class="fav-btn" aria-label="Ajouter aux favoris">♥</button>
+            <a href="#">
+              <div class="moto-visual">R 1250 GS</div>
+              <div class="moto-body">
+                <p class="moto-meta">BMW Motorrad · 2019 · Adventure / Trail</p>
+                <h3>R 1250 GS</h3>
+                <p>La reine des trails, avec son boxer à distribution variable ShiftCam.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="moto-card reveal" data-id="yamaha-mt-07-2021">
+            <button class="fav-btn" aria-label="Ajouter aux favoris">♥</button>
+            <a href="#">
+              <div class="moto-visual">MT-07</div>
+              <div class="moto-body">
+                <p class="moto-meta">Yamaha · 2021 · Naked bikes</p>
+                <h3>MT-07</h3>
+                <p>Le roadster de référence : un bicylindre CP2 vif et coupleux dans un châssis léger.</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUES -->
+    <section class="section" id="marques">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark">Constructeurs</p>
+            <h2>Les grandes maisons.</h2>
+            <p class="muted">De Hamamatsu à Bologne, de Milwaukee à Hinckley.</p>
+          </div>
+          <a href="#marques" class="link-arrow">Toutes les marques →</a>
+        </div>
+
+        <div class="brand-grid reveal">
+          <a href="#" class="brand"><span class="brand-logo">Y</span>Yamaha</a>
+          <a href="#" class="brand"><span class="brand-logo">H</span>Honda</a>
+          <a href="#" class="brand"><span class="brand-logo">K</span>Kawasaki</a>
+          <a href="#" class="brand"><span class="brand-logo">S</span>Suzuki</a>
+          <a href="#" class="brand"><span class="brand-logo">D</span>Ducati</a>
+          <a href="#" class="brand"><span class="brand-logo">BM</span>BMW Motorrad</a>
+          <a href="#" class="brand"><span class="brand-logo">K</span>KTM</a>
+          <a href="#" class="brand"><span class="brand-logo">A</span>Aprilia</a>
+          <a href="#" class="brand"><span class="brand-logo">MA</span>MV Agusta</a>
+          <a href="#" class="brand"><span class="brand-logo">T</span>Triumph</a>
+          <a href="#" class="brand"><span class="brand-logo">MG</span>Moto Guzzi</a>
+          <a href="#" class="brand"><span class="brand-logo">B</span>Benelli</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARATEUR -->
+    <section class="section" id="comparateur">
+      <div class="container">
+        <a href="#" class="compare-banner reveal">
+          <div>
+            <p class="eyebrow">Comparateur</p>
+            <h2>Deux motos.<br>Un seul choix.</h2>
+          </div>
+          <span class="btn btn-primary">Comparer maintenant</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="a-propos">
+    <div class="container footer-inner">
+      <div>
+        <a href="index.html" class="logo">MOTO <span>·</span> ATELIER</a>
+        <p class="footer-text">L'encyclopédie éditoriale de la moto. Une collection soignée, en expansion continue.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Accueil</a>
+        <a href="#motos">Les motos</a>
+        <a href="#marques">Les marques</a>
+        <a href="#categories">Catégories</a>
+        <a href="#comparateur">Comparateur</a>
+        <a href="#favoris">Favoris</a>
+        <a href="#a-propos">À propos</a>
+      </nav>
+    </div>
+    <div class="container footer-note">
+      Les caractéristiques proviennent des données constructeur. Toute valeur non vérifiée est indiquée « Non renseigné ». Photographies d'illustration.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
